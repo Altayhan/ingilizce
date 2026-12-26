@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark" data-runtime="phone">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#080D18">
+<meta name="robots" content="noindex">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="ALTAY English">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self' blob:">
+<link rel="apple-touch-icon" href="icon-180.png">
+<title>ALTAY ENGLISH AI</title>
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#main">İçeriğe geç</a>
+<header class="top">
+  <button id="menu" class="icon-btn" aria-label="Menüyü aç veya kapat" aria-expanded="false">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 6h18M3 12h12M3 18h18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+  </button>
+  <a href="#/" class="brand"><img src="icon.svg" alt="" width="28" height="28"><span>ALTAY <b>ENGLISH AI</b></span></a>
+  <button id="focus" class="btn ghost small" aria-pressed="false">Odak modu</button>
+</header>
+<nav class="side" id="side" aria-label="Ana menü"></nav>
+<main id="main" tabindex="-1"></main>
+<nav class="bottom" id="bottom" aria-label="Alt menü"></nav>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript>Bu uygulama için JavaScript gerekli.</noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>
